@@ -1,0 +1,24 @@
+# Operating system
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# R
+.Rhistory
+.RData
+.Rapp.history
+
+# Editor / temp
+*.log
+~$*
+*.tmp
+.vscode/
+.idea/

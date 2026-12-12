@@ -1,0 +1,2 @@
+n_subsample,n_genes_union,deg_median,deg_min,deg_max,n_freq100,n_freq80,frac_freq80
+25,7662,1572,1213,2987,261,444,0.0579
