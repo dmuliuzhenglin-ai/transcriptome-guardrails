@@ -45,8 +45,15 @@ through exported files.
   uses GSE168375 (n = 49; the gate excludes LPCAT2 and SPP1).
 
 ## Citation and DOI
-A citable DOI for this release is issued through Zenodo. The DOI and full citation will be added
-here once the archived release is published (see the *Releases* and *Cite this repository* panel).
+Every release is archived on Zenodo and receives a citable DOI. Please cite the concept DOI,
+which always resolves to the latest archived version:
+
+- **Concept DOI (recommended):** https://doi.org/10.5281/zenodo.25143130
+- Zenodo record: https://zenodo.org/records/25143130
+- Version-specific DOIs are listed on the Zenodo record and on each GitHub *Release*.
+
+Suggested citation: Liu, Z. *Guardrails for transcriptome re-analysis: reproducibility code and
+audited intermediate data*. Zenodo. https://doi.org/10.5281/zenodo.25143130
 
 ## License
 Released under the [MIT License](LICENSE), except where underlying data providers retain their

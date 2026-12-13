@@ -1,0 +1,31 @@
+{
+  "upload_type": "software",
+  "title": "Guardrails for transcriptome re-analysis: reproducibility code and audited intermediate data",
+  "creators": [
+    {
+      "name": "Liu, Zhenglin",
+      "affiliation": "Department of Neurosurgery, The Second Affiliated Hospital of Dalian Medical University"
+    }
+  ],
+  "description": "Reproducible R and Python source code, audited intermediate tables and publication-ready figures for the manuscript 'Guardrails for transcriptome re-analysis: three calibrated safeguards for pathway direction, perturbation reversal and sample contamination, motivated by an audit of 150 epilepsy differential-expression pipelines'. The repository links the problem to the solution on the same real dataset (GSE32534): the fixed B1 direction-resolved pathway scoring and B3 contamination gate are applied to 25 leave-one-out 4-versus-4 differential-expression pipelines, with the R and Python stacks communicating only through exported files.",
+  "version": "1.0.2",
+  "license": "MIT",
+  "keywords": [
+    "transcriptome re-analysis",
+    "pipeline audit",
+    "pathway scoring",
+    "perturbation reversal",
+    "sample contamination",
+    "reproducibility",
+    "differential expression",
+    "bioinformatics"
+  ],
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/dmuliuzhenglin-ai/transcriptome-guardrails",
+      "relation": "isSupplementTo"
+    }
+  ],
+  "access_right": "open"
+}
