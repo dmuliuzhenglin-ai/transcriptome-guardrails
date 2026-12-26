@@ -1,0 +1,7 @@
+date	query_or_candidate	source	decision	reason
+2026-12-04	GEO rescue transcriptome control treatment disease expression matrix reversal shared control microglia	Web search	Screened	General query; few records contained all three required arms
+2026-12-04	"rescue" "GSE" "RNA-seq" microglia control treatment	Web search	Screened	Identified treatment-only and disease-only records
+2026-12-04	"reversal" "transcriptome" "GSE" rescue	Web search	Screened	Mostly unrelated or lacked a rescue arm
+2026-12-04	GSE162092	Frontiers/NCBI GEO	Included	WT vehicle; CD vehicle; CD VERCUR; normalized 12-sample matrix available
+2026-12-04	GSE153454	Frontiers	Excluded	BV2 apoE-fragment treatment experiment; no disease-plus-rescue three-arm contrast identified
+2026-12-04	GSE146176	PMC	Excluded	Light-damage retinal transcriptome; matched rescue arm not identified in retrieved record

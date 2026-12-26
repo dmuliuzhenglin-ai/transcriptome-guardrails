@@ -1,0 +1,3 @@
+geometry	shared_group	error_correlation	appropriate_statistic	expected_artifact
+A=D-C; B=T-D	D	-rho_noise	sign reversal	reversal inflated
+A=D-C; B=T-C	C	+rho_noise	sign concordance	concordance inflated; reversal is conservative

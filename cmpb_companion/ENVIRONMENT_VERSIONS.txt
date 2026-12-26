@@ -1,0 +1,11 @@
+Verified with the following local Python package versions on 2026-12-26:
+
+numpy 2.5.4
+pandas 3.1.0
+scipy 1.18.1
+scikit-learn 1.9.1
+matplotlib 3.11.2
+
+The portable B2 verifier completed with: All 17 portable B2 checks passed.
+The GSE32534 B1/B3 closed-loop script and figure script also completed with exit code 0.
+R bridge/audit scripts were not rerun in this final packaging pass; use R 4.4.x and requirements-r.txt when regenerating from GEO/raw bridge inputs.

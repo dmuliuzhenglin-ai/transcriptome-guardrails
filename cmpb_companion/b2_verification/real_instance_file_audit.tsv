@@ -1,0 +1,7 @@
+dataset	rho_noise	file	n_rows	summary_matches_recalculation	recalc_null_median_reversal	recalc_null_q95	recalc_null_max	recalc_empirical_p	recalc_null_median_n_double_hit
+mouse_Tau22_Lgals3KO	0.4	results\74_reanalysis_topreview\m4_null_dist_mouse_Tau22_Lgals3KO_rho40.tsv	500	True	0.7758344520380767	0.8210249192813974	0.8467741935483871	0.001996007984031936	258.0
+mouse_Tau22_Lgals3KO	0.5	results\74_reanalysis_topreview\m4_null_dist_mouse_Tau22_Lgals3KO_rho50.tsv	500	True	0.8260127615373201	0.8605549814862653	0.8816793893129771	0.1437125748502994	293.0
+mouse_Tau22_Lgals3KO	0.6	results\74_reanalysis_topreview\m4_null_dist_mouse_Tau22_Lgals3KO_rho60.tsv	500	True	0.8685068198893157	0.9009404924760601	0.9242424242424242	0.7944111776447106	341.0
+human_iMGL_TD139	0.4	results\74_reanalysis_topreview\m4_null_dist_human_iMGL_TD139_rho40.tsv	500	True	0.636582776385408	0.6755356015330171	0.6972477064220184	0.001996007984031936	439.0
+human_iMGL_TD139	0.5	results\74_reanalysis_topreview\m4_null_dist_human_iMGL_TD139_rho50.tsv	500	True	0.6704945331843379	0.7056749943545005	0.7219730941704036	0.001996007984031936	463.0
+human_iMGL_TD139	0.6	results\74_reanalysis_topreview\m4_null_dist_human_iMGL_TD139_rho60.tsv	500	True	0.7077983081900753	0.7405857740585774	0.7673956262425448	0.001996007984031936	493.0

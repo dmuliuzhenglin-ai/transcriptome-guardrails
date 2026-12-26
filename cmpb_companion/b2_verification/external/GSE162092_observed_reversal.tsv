@@ -1,0 +1,2 @@
+dataset	n_genes_protein_coding	n_disease_hit	n_rescue_hit	n_double_hit	n_reversed	reversal_fraction	binom_p_vs_0.5	naive_permutation_p	fc_filter	test	design
+GSE162092_WBS_CD_VERCUR	14749	502	111	33	32	0.9696969696969697	3.958120942115784e-09	0.0002	0.32192809488736235	two-sample Student t-test on log2(normalized count + 1)	A=CD vehicle-WT vehicle; B=CD VERCUR-CD vehicle; shared CD vehicle reference

@@ -1,0 +1,10 @@
+# R packages used by the GSE32534 bridge and audit-rebuild scripts.
+# Install from CRAN/Bioconductor as appropriate for R 4.4.x.
+data.table
+GEOquery
+Biobase
+limma
+edgeR
+DESeq2
+AnnotationDbi
+hgu133plus2.db

@@ -1,0 +1,72 @@
+check	passed	detail
+B2a 1000 evaluations per rho	True	{0.0: 1000, 0.2: 1000, 0.4: 1000, 0.5: 1000, 0.6: 1000, 0.8: 1000}
+B2b 1000 evaluations per combination	True	
+MC null 5000 per rho	True	{0.0: 5000, 0.2: 5000, 0.4: 5000, 0.5: 5000, 0.6: 5000, 0.8: 5000}
+B2a expected parameter grid	True	
+B2b expected parameter grid	True	
+B2a summary recomputation rule_gt70	True	
+B2b summary recomputation rule_gt70	True	
+B2a summary recomputation binomial	True	
+B2b summary recomputation binomial	True	
+B2a summary recomputation permutation	True	
+B2b summary recomputation permutation	True	
+B2a summary recomputation shared_reference_mc	True	
+B2b summary recomputation shared_reference_mc	True	
+Power loss arithmetic	True	
+Mouse observed 346/407	True	
+Human observed 414/519	True	
+Original null files internally reproduce summary	True	
+real_null_dist_mouse_Tau22_Lgals3KO_rho40_seed42.tsv row count	True	
+real_null_dist_mouse_Tau22_Lgals3KO_rho40_seed42.tsv median	True	
+real_null_dist_mouse_Tau22_Lgals3KO_rho40_seed42.tsv q95	True	
+real_null_dist_mouse_Tau22_Lgals3KO_rho40_seed42.tsv empirical P	True	
+real_null_dist_mouse_Tau22_Lgals3KO_rho50_seed42.tsv row count	True	
+real_null_dist_mouse_Tau22_Lgals3KO_rho50_seed42.tsv median	True	
+real_null_dist_mouse_Tau22_Lgals3KO_rho50_seed42.tsv q95	True	
+real_null_dist_mouse_Tau22_Lgals3KO_rho50_seed42.tsv empirical P	True	
+real_null_dist_mouse_Tau22_Lgals3KO_rho60_seed42.tsv row count	True	
+real_null_dist_mouse_Tau22_Lgals3KO_rho60_seed42.tsv median	True	
+real_null_dist_mouse_Tau22_Lgals3KO_rho60_seed42.tsv q95	True	
+real_null_dist_mouse_Tau22_Lgals3KO_rho60_seed42.tsv empirical P	True	
+real_null_dist_human_iMGL_TD139_rho40_seed42.tsv row count	True	
+real_null_dist_human_iMGL_TD139_rho40_seed42.tsv median	True	
+real_null_dist_human_iMGL_TD139_rho40_seed42.tsv q95	True	
+real_null_dist_human_iMGL_TD139_rho40_seed42.tsv empirical P	True	
+real_null_dist_human_iMGL_TD139_rho50_seed42.tsv row count	True	
+real_null_dist_human_iMGL_TD139_rho50_seed42.tsv median	True	
+real_null_dist_human_iMGL_TD139_rho50_seed42.tsv q95	True	
+real_null_dist_human_iMGL_TD139_rho50_seed42.tsv empirical P	True	
+real_null_dist_human_iMGL_TD139_rho60_seed42.tsv row count	True	
+real_null_dist_human_iMGL_TD139_rho60_seed42.tsv median	True	
+real_null_dist_human_iMGL_TD139_rho60_seed42.tsv q95	True	
+real_null_dist_human_iMGL_TD139_rho60_seed42.tsv empirical P	True	
+GSE162092_null_dist_rho40_seed42.tsv row count	True	
+GSE162092_null_dist_rho40_seed42.tsv median	True	
+GSE162092_null_dist_rho40_seed42.tsv q95	True	
+GSE162092_null_dist_rho40_seed42.tsv empirical P	True	
+GSE162092_null_dist_rho50_seed42.tsv row count	True	
+GSE162092_null_dist_rho50_seed42.tsv median	True	
+GSE162092_null_dist_rho50_seed42.tsv q95	True	
+GSE162092_null_dist_rho50_seed42.tsv empirical P	True	
+GSE162092_null_dist_rho60_seed42.tsv row count	True	
+GSE162092_null_dist_rho60_seed42.tsv median	True	
+GSE162092_null_dist_rho60_seed42.tsv q95	True	
+GSE162092_null_dist_rho60_seed42.tsv empirical P	True	
+External double-hit count	True	
+External reversal count	True	
+External reversal fraction	True	
+External binomial P	True	
+Fig_B2a_type1_error_inflation PDF nonempty	True	
+Fig_B2a_type1_error_inflation PNG nonempty	True	
+Fig_B2a_type1_error_inflation PNG dimensions	True	1876x1266
+Fig_B2b_power_curves PDF nonempty	True	
+Fig_B2b_power_curves PNG nonempty	True	
+Fig_B2b_power_curves PNG dimensions	True	2986x1257
+Fig_B2_real_instance_nulls PDF nonempty	True	
+Fig_B2_real_instance_nulls PNG nonempty	True	
+Fig_B2_real_instance_nulls PNG dimensions	True	3586x1110
+Fig_B2_integrated PDF nonempty	True	
+Fig_B2_integrated PNG nonempty	True	
+Fig_B2_integrated PNG dimensions	True	3586x2374
+Master seed 42	True	
+REPORT exists	True	

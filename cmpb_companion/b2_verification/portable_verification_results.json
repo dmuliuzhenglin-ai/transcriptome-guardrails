@@ -1,0 +1,92 @@
+{
+  "all_passed": true,
+  "n_checks": 17,
+  "master_seed": 42,
+  "checks": [
+    {
+      "check": "B2a has 1000 evaluations per rho",
+      "passed": true,
+      "detail": "{0.0: 1000, 0.2: 1000, 0.4: 1000, 0.5: 1000, 0.6: 1000, 0.8: 1000}"
+    },
+    {
+      "check": "B2b has 1000 evaluations per rho/q combination",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "B2a summary reconstructs: rule_gt70",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "B2b summary reconstructs: rule_gt70",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "B2a summary reconstructs: binomial",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "B2b summary reconstructs: binomial",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "B2a summary reconstructs: permutation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "B2b summary reconstructs: permutation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "B2a summary reconstructs: shared_reference_mc",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "B2b summary reconstructs: shared_reference_mc",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "Real null empirical P: mouse_Tau22_Lgals3KO rho=0.4",
+      "passed": true,
+      "detail": "{'n': 500, 'empirical_p': np.float64(0.001996007984031936)}"
+    },
+    {
+      "check": "Real null empirical P: mouse_Tau22_Lgals3KO rho=0.5",
+      "passed": true,
+      "detail": "{'n': 500, 'empirical_p': np.float64(0.12375249500998003)}"
+    },
+    {
+      "check": "Real null empirical P: mouse_Tau22_Lgals3KO rho=0.6",
+      "passed": true,
+      "detail": "{'n': 500, 'empirical_p': np.float64(0.8383233532934131)}"
+    },
+    {
+      "check": "Real null empirical P: human_iMGL_TD139 rho=0.4",
+      "passed": true,
+      "detail": "{'n': 500, 'empirical_p': np.float64(0.001996007984031936)}"
+    },
+    {
+      "check": "Real null empirical P: human_iMGL_TD139 rho=0.5",
+      "passed": true,
+      "detail": "{'n': 500, 'empirical_p': np.float64(0.001996007984031936)}"
+    },
+    {
+      "check": "Real null empirical P: human_iMGL_TD139 rho=0.6",
+      "passed": true,
+      "detail": "{'n': 500, 'empirical_p': np.float64(0.001996007984031936)}"
+    },
+    {
+      "check": "GSE162092 external counts and binomial P",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}

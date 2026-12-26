@@ -1,0 +1,10 @@
+{
+  "seed": 42,
+  "python": "3.11.16 (main, Aug 14 2026, 15:34:35) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "1.26.4",
+  "pandas": "2.3.3",
+  "scipy": "1.17.1",
+  "matplotlib": "3.11.2",
+  "primary_evaluations": 16000,
+  "external_dataset": "GSE162092"
+}

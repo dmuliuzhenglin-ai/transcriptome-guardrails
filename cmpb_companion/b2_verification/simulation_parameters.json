@@ -1,0 +1,18 @@
+{
+  "master_seed": 42,
+  "alpha": 0.05,
+  "n_eval_per_combination": 1000,
+  "n_mc_null_per_rho": 5000,
+  "n_permutations_per_replicate": 199,
+  "G": 20000,
+  "n_de": 3771,
+  "target_disease_hits": 3771,
+  "sigma": 0.15306122448979592,
+  "fc_filter": 0.3,
+  "kappa": 0.1,
+  "effect_distribution": "empirical mouse Tau22 disease log2FC, sampled with replacement",
+  "python": "3.11.16 (main, Aug 14 2026, 15:34:35) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "1.26.4",
+  "pandas": "2.3.3",
+  "scipy": "scipy.stats"
+}
