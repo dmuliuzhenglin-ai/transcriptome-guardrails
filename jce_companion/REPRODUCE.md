@@ -66,12 +66,11 @@ the versioned ZIP and its SHA-256 sidecar.
 - Public expression data: GEO GSE32534, GSE16969 and GSE143272 (plus the
   validation cohorts named in the manuscript).
 - Frozen pipeline grid and platform maps: `audit_rebuild/output`.
-- Archived code commit:
-  `https://github.com/dmuliuzhenglin-ai/transcriptome-guardrails/commit/655414169c20482e4ba70bcf8ef0ed9a31adc94f`
+- Archived code commits (earlier audit/CMPB state; JCE v2/v3 state):
+  `https://github.com/dmuliuzhenglin-ai/transcriptome-guardrails/commit/655414169c20482e4ba70bcf8ef0ed9a31adc94f
+  JCE v2/v3 companion: `https://github.com/dmuliuzhenglin-ai/transcriptome-guardrails/commit/549d6086fb98212ab76ce979e4260bc5f39b7022` (`jce_companion/`)`
 
-The v2/v3 analysis scripts in this package are newer than that fixed commit.
-Creating a new commit/release, pushing, minting a DOI or submitting to a journal
-requires explicit author action and is not performed by the build scripts.
+The v2/v3 analysis scripts were added in JCE companion commit 549d6086fb98212ab76ce979e4260bc5f39b7022 under `jce_companion/`; the authorized push to `main` was completed on 27 December 2026. No GitHub release or Zenodo DOI was minted, and actual journal submission and any APC decision remain author actions in Editorial Manager.
 
 ## 5. Known non-recoverable item
 
