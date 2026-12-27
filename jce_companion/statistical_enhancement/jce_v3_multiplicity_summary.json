@@ -1,0 +1,125 @@
+{
+  "monte_carlo_draws_frozen": 10000,
+  "multiplicity_note": "BH controls FDR under positive dependence; BY is valid under arbitrary dependence. Families are the 48 non-empty L1 same-dataset/same-contrast pairs and, separately, all 158 non-empty same-dataset pairs.",
+  "families": {
+    "L1_nonempty_48": {
+      "family": "L1_nonempty_48",
+      "n": 48,
+      "raw_p_lt_0_05": 30,
+      "bh_q_lt_0_05": 30,
+      "by_q_lt_0_05": 30,
+      "min_p": 9.999000099990002e-05,
+      "max_p_among_raw_sig": 0.006999300069993001,
+      "max_bh_q": 1.0,
+      "blocks": {
+        "C2/sun2024": {
+          "n": 30,
+          "raw_p_lt_0_05": 30,
+          "bh_q_lt_0_05": 30,
+          "by_q_lt_0_05": 30
+        },
+        "C3/yang2024": {
+          "n": 18,
+          "raw_p_lt_0_05": 0,
+          "bh_q_lt_0_05": 0,
+          "by_q_lt_0_05": 0
+        }
+      }
+    },
+    "all_nonempty_158": {
+      "family": "all_nonempty_158",
+      "n": 158,
+      "raw_p_lt_0_05": 46,
+      "bh_q_lt_0_05": 33,
+      "by_q_lt_0_05": 27,
+      "min_p": 9.999000099990002e-05,
+      "max_p_among_raw_sig": 0.04559544045595441,
+      "max_bh_q": 1.0,
+      "blocks": {
+        "C2/sun2024": {
+          "n": 30,
+          "raw_p_lt_0_05": 30,
+          "bh_q_lt_0_05": 30,
+          "by_q_lt_0_05": 27
+        },
+        "C3/yang2024": {
+          "n": 18,
+          "raw_p_lt_0_05": 0,
+          "bh_q_lt_0_05": 0,
+          "by_q_lt_0_05": 0
+        },
+        "C3/zhang2025": {
+          "n": 18,
+          "raw_p_lt_0_05": 8,
+          "bh_q_lt_0_05": 3,
+          "by_q_lt_0_05": 0
+        },
+        "C4/yang2024": {
+          "n": 24,
+          "raw_p_lt_0_05": 0,
+          "bh_q_lt_0_05": 0,
+          "by_q_lt_0_05": 0
+        },
+        "C4/zhang2025": {
+          "n": 24,
+          "raw_p_lt_0_05": 6,
+          "bh_q_lt_0_05": 0,
+          "by_q_lt_0_05": 0
+        },
+        "C5/yang2024": {
+          "n": 22,
+          "raw_p_lt_0_05": 0,
+          "bh_q_lt_0_05": 0,
+          "by_q_lt_0_05": 0
+        },
+        "C5/zhang2025": {
+          "n": 22,
+          "raw_p_lt_0_05": 2,
+          "bh_q_lt_0_05": 0,
+          "by_q_lt_0_05": 0
+        }
+      }
+    }
+  },
+  "strata_sensitivity": [
+    {
+      "expression_strata": 10,
+      "seed_note": "frozen v2 seed 2026122702",
+      "L1_nonempty_n": 48,
+      "L1_median_expected_stratified": 12.273455103916211,
+      "L1_median_null_q975": 18.5,
+      "L1_raw_p_lt_0_05": 30,
+      "L1_bh_q_lt_0_05": 30,
+      "L1_Sun_C2_sig": 30,
+      "L1_Yang_C3_sig": 0,
+      "all_nonempty_n": 158,
+      "all_raw_p_lt_0_05": 46
+    },
+    {
+      "expression_strata": 5,
+      "seed_note": "v3 sensitivity seed 2026122708",
+      "L1_nonempty_n": 48,
+      "L1_median_expected_stratified": 12.341566643025752,
+      "L1_median_null_q975": 18.5,
+      "L1_raw_p_lt_0_05": 30,
+      "L1_bh_q_lt_0_05": 30,
+      "L1_Sun_C2_sig": 30,
+      "L1_Yang_C3_sig": 0,
+      "all_nonempty_n": 158,
+      "all_raw_p_lt_0_05": 46
+    },
+    {
+      "expression_strata": 20,
+      "seed_note": "v3 sensitivity seed 2026122723",
+      "L1_nonempty_n": 48,
+      "L1_median_expected_stratified": 12.205896032807997,
+      "L1_median_null_q975": 18.0,
+      "L1_raw_p_lt_0_05": 30,
+      "L1_bh_q_lt_0_05": 30,
+      "L1_Sun_C2_sig": 30,
+      "L1_Yang_C3_sig": 0,
+      "all_nonempty_n": 158,
+      "all_raw_p_lt_0_05": 45
+    }
+  ]
+}

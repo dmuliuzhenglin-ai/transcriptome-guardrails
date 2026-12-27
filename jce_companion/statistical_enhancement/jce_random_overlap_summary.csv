@@ -1,0 +1,4 @@
+scope,n_comparisons,median_observed_overlap,median_expected_uniform_overlap,median_observed_minus_expected,n_observed_above_95pct_uniform,note
+all_matched_same_dataset,210,1.0,0.07639419404125286,0.840208810797046,94,"Uniform-gene null; not expression-detectability, direction, or pathway matched."
+L1_same_contrast,60,16.5,4.6943272372337645,10.382684308860409,42,"Uniform-gene null; not expression-detectability, direction, or pathway matched."
+L1_nonempty,48,84.5,5.558812917192856,69.6033961753563,42,"Uniform-gene null; not expression-detectability, direction, or pathway matched."

@@ -1,0 +1,4 @@
+expression_strata,seed_note,L1_nonempty_n,L1_median_expected_stratified,L1_median_null_q975,L1_raw_p_lt_0_05,L1_bh_q_lt_0_05,L1_Sun_C2_sig,L1_Yang_C3_sig,all_nonempty_n,all_raw_p_lt_0_05
+10,frozen v2 seed 2026122702,48,12.273455103916211,18.5,30,30,30,0,158,46
+5,v3 sensitivity seed 2026122708,48,12.341566643025752,18.5,30,30,30,0,158,46
+20,v3 sensitivity seed 2026122723,48,12.205896032807997,18.0,30,30,30,0,158,45

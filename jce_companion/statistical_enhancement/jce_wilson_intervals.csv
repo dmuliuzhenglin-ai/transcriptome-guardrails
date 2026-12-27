@@ -1,0 +1,7 @@
+endpoint,events,denominator,percent,wilson95_low_pct,wilson95_high_pct,interpretation
+literature_explicit_threshold_and_complete_list,3,65,4.615384615384615,1.5819840413512567,12.713847263338831,"Naive binomial interval; does not adjust for shared datasets, contrasts, controls, lists, or repeated folds."
+pipeline_zero_overlap_with_every_list,45,150,30.0,23.240829378731657,37.75798039599141,"Naive binomial interval; does not adjust for shared datasets, contrasts, controls, lists, or repeated folds."
+matched_dataset_list_pair_zero_overlap,101,210,48.095238095238095,41.43273061120574,54.82618005835344,"Naive binomial interval; does not adjust for shared datasets, contrasts, controls, lists, or repeated folds."
+same_dataset_same_contrast_pair_zero_overlap,18,60,30.0,19.898166138769106,42.508707946914484,"Naive binomial interval; does not adjust for shared datasets, contrasts, controls, lists, or repeated folds."
+same_contrast_nonempty_pair_zero_overlap,6,48,12.5,5.857051438571979,24.700458286386834,"Naive binomial interval; does not adjust for shared datasets, contrasts, controls, lists, or repeated folds."
+b2_shared_reference_null_rejection,59,1000,5.9,4.601429821280047,7.536090277145916,"Naive binomial interval; does not adjust for shared datasets, contrasts, controls, lists, or repeated folds."

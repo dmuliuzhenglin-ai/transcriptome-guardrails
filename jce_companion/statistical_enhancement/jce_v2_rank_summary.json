@@ -1,0 +1,63 @@
+{
+  "n_rank_files": 15,
+  "engine_concordance": {
+    "n_contrast_engine_pairs": 15,
+    "median_spearman_logfc_all": 0.9826697734343851,
+    "median_sign_agreement_all": 0.9586964759378552,
+    "by_contrast": [
+      {
+        "contrast": "C1",
+        "median_rho_logfc": 0.7529718481713712,
+        "median_sign": 0.8492836407903361
+      },
+      {
+        "contrast": "C2",
+        "median_rho_logfc": 0.9488709953398275,
+        "median_sign": 0.9370124919359568
+      },
+      {
+        "contrast": "C3",
+        "median_rho_logfc": 0.9889239417466972,
+        "median_sign": 0.9586964759378552
+      },
+      {
+        "contrast": "C4",
+        "median_rho_logfc": 0.9890553039819838,
+        "median_sign": 0.9638828324959712
+      },
+      {
+        "contrast": "C5",
+        "median_rho_logfc": 0.9826697734343851,
+        "median_sign": 0.9608605003790751
+      }
+    ]
+  },
+  "list_enrichment": {
+    "n_rows": 21,
+    "L1": [
+      {
+        "contrast": "C2",
+        "published_list": "sun2024",
+        "n": 3,
+        "median_auc": 0.9648666232921275,
+        "min_auc": 0.9303975928879006,
+        "max_auc": 0.9685879023435532
+      },
+      {
+        "contrast": "C3",
+        "published_list": "yang2024",
+        "n": 3,
+        "median_auc": 0.5427274743059215,
+        "min_auc": 0.5372675726187083,
+        "max_auc": 0.5435123390619777
+      }
+    ],
+    "all_same_dataset_median_auc": 0.6290113503430396
+  },
+  "yang_direction": {
+    "n_rows": 9,
+    "median_spearman": -0.12566844919786097,
+    "median_sign_agreement": 0.48484848484848486
+  },
+  "interpretation_caveat": "No FC/FDR threshold is applied to genome-wide rankings; edgeR/DESeq2 internal expression filtering remains. MWU and sign tests treat genes as exchangeable and are descriptive because genes are co-regulated and the 150 pipelines are deterministic grid fits, not independent studies."
+}

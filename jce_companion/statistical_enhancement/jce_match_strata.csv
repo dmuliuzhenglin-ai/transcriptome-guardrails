@@ -1,0 +1,8 @@
+match_level,contrast,published_list,n,zero_overlap_n,zero_overlap_pct,nonempty_n,nonempty_zero_n,nonempty_zero_pct
+L1_same_dataset_same_contrast,C2,sun2024,30,0,0.0,30,0,0.0
+L1_same_dataset_same_contrast,C3,yang2024,30,18,60.0,18,6,33.33333333333333
+L2_same_dataset_diff_contrast_or_rule,C3,zhang2025,30,16,53.333333333333336,18,4,22.22222222222222
+L2_same_dataset_diff_contrast_or_rule,C4,yang2024,30,18,60.0,24,12,50.0
+L2_same_dataset_diff_contrast_or_rule,C4,zhang2025,30,12,40.0,24,6,25.0
+L2_same_dataset_diff_contrast_or_rule,C5,yang2024,30,18,60.0,22,10,45.45454545454545
+L2_same_dataset_diff_contrast_or_rule,C5,zhang2025,30,19,63.33333333333333,22,11,50.0

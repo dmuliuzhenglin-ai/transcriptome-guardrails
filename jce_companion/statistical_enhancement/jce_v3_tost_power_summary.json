@@ -1,0 +1,22 @@
+{
+  "n": 10,
+  "fisher_df": 6,
+  "mde_rho_80pct_two_sided_alpha_0.05": 0.8156704278388808,
+  "zero_effect_90ci_halfwidth_rho": 0.5859714153823867,
+  "analytic_expected_width_n_delta_0.30": 33,
+  "analytic_expected_width_n_delta_0.50": 13,
+  "simulation": {
+    "n_per_cell": 1000,
+    "seed": 2026122704,
+    "true_partial_rho": 0.0,
+    "controls": 1
+  },
+  "sim_n_for_80pct_equivalence_power": {
+    "delta_0.30": 96,
+    "delta_0.50": 32
+  },
+  "sim_equivalence_power_at_n10": {
+    "delta_0.30": 0.0,
+    "delta_0.50": 0.0
+  }
+}

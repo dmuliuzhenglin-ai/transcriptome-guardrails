@@ -1,0 +1,50 @@
+{
+  "cohort": "GSE32534",
+  "n_samples": 10,
+  "n_epilepsy": 5,
+  "n_control": 5,
+  "control_variable": "fixed microglial composite (rank-residual partial Spearman)",
+  "microglial_markers_requested": [
+    "P2RY12",
+    "TMEM119",
+    "CX3CR1",
+    "AIF1",
+    "C1QA",
+    "C1QB",
+    "C1QC",
+    "TYROBP",
+    "CSF1R",
+    "ITGAM"
+  ],
+  "microglial_markers_available": [
+    "P2RY12",
+    "TMEM119",
+    "CX3CR1",
+    "AIF1",
+    "C1QA",
+    "C1QB",
+    "C1QC",
+    "TYROBP",
+    "CSF1R",
+    "ITGAM"
+  ],
+  "n_genes_evaluated": 21467,
+  "nominal_partial_p_gt_0_05_n": 20357,
+  "nominal_partial_p_gt_0_05_pct": 94.8292728373783,
+  "median_ci90_width": 1.1325668279092835,
+  "note_on_archived_screen": "The manuscript's 591/1,366 candidate screen used a recurrent-candidate set and additional gate clauses not recoverable from the frozen local tables; this genome-wide result is a power/equivalence demonstration and must not be reported as the same denominator.",
+  "delta_0.30_counts": {
+    "inconclusive_CI_crosses_bound": 21129,
+    "meaningful_association_CI_outside_bound": 338
+  },
+  "delta_0.30_equivalent_pct": 0.0,
+  "delta_0.30_inconclusive_pct": 98.4254902874179,
+  "delta_0.30_meaningful_pct": 1.5745097125821028,
+  "delta_0.50_counts": {
+    "inconclusive_CI_crosses_bound": 21359,
+    "meaningful_association_CI_outside_bound": 108
+  },
+  "delta_0.50_equivalent_pct": 0.0,
+  "delta_0.50_inconclusive_pct": 99.49690222201518,
+  "delta_0.50_meaningful_pct": 0.5030977779848139
+}

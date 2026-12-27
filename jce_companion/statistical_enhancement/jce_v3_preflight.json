@@ -1,0 +1,120 @@
+{
+  "python": "3.14.7",
+  "python_modules": {
+    "numpy": {
+      "status": "ok",
+      "version": "2.5.4"
+    },
+    "pandas": {
+      "status": "ok",
+      "version": "3.1.0"
+    },
+    "scipy": {
+      "status": "ok",
+      "version": "1.18.1"
+    },
+    "matplotlib": {
+      "status": "ok",
+      "version": "3.11.2"
+    },
+    "docx": {
+      "status": "ok",
+      "version": "1.2.0"
+    }
+  },
+  "rscript": {
+    "path": "D:\\R\\R-4.4.3\\bin\\Rscript.exe",
+    "status": "ok",
+    "bytes": 154112
+  },
+  "bundled_artifacts": {
+    "jce_v2_expression_matched_overlap.csv": {
+      "status": "ok",
+      "bytes": 43304
+    },
+    "jce_v2_expression_matched_summary.csv": {
+      "status": "ok",
+      "bytes": 674
+    },
+    "jce_v2_rank_summary.json": {
+      "status": "ok",
+      "bytes": 1948
+    },
+    "jce_v2_gse32534_partial_tost.csv": {
+      "status": "ok",
+      "bytes": 3306255
+    },
+    "jce_v2_gse32534_tost_summary.json": {
+      "status": "ok",
+      "bytes": 1543
+    },
+    "jce_v3_multiplicity_summary.json": {
+      "status": "ok",
+      "bytes": 3488
+    },
+    "jce_v3_l1_multiplicity_adjusted.csv": {
+      "status": "ok",
+      "bytes": 6820
+    },
+    "jce_v3_strata_sensitivity.csv": {
+      "status": "ok",
+      "bytes": 422
+    },
+    "jce_v3_tost_power_summary.json": {
+      "status": "ok",
+      "bytes": 553
+    },
+    "jce_v3_tost_power_curve.csv": {
+      "status": "ok",
+      "bytes": 1348
+    },
+    "JCE_FigS2_tost_power.png": {
+      "status": "ok",
+      "bytes": 98655
+    },
+    "JCE_V3_REVIEWER_RESPONSE_NOTES.md": {
+      "status": "ok",
+      "bytes": 5530
+    }
+  },
+  "external_sources": {
+    "D:\\癫痫_复现审计\\data\\geo\\GSE32534_expr.csv": {
+      "status": "ok",
+      "bytes": 4960010
+    },
+    "D:\\癫痫_复现审计\\data\\geo\\GSE16969_expr.csv": {
+      "status": "ok",
+      "bytes": 7146814
+    },
+    "D:\\癫痫_复现审计\\data\\geo\\GSE143272_expr.csv": {
+      "status": "ok",
+      "bytes": 22414351
+    },
+    "C:\\Users\\19367\\Desktop\\小胶质细胞脂滴累积（LDAM）联合铁死亡在海马起源颞叶癫痫中的生信研究\\2026-12-13_GigaScience_Revision\\audit_rebuild\\output\\overlap_long.csv": {
+      "status": "ok",
+      "bytes": 34761
+    },
+    "C:\\Users\\19367\\Desktop\\小胶质细胞脂滴累积（LDAM）联合铁死亡在海马起源颞叶癫痫中的生信研究\\2026-12-13_GigaScience_Revision\\audit_rebuild\\output\\pipeline_deg_long.csv": {
+      "status": "ok",
+      "bytes": 6868788
+    },
+    "C:\\Users\\19367\\Desktop\\小胶质细胞脂滴累积（LDAM）联合铁死亡在海马起源颞叶癫痫中的生信研究\\2026-12-13_GigaScience_Revision\\audit_rebuild\\output\\map_GPL570.csv": {
+      "status": "ok",
+      "bytes": 1068830
+    },
+    "C:\\Users\\19367\\Desktop\\小胶质细胞脂滴累积（LDAM）联合铁死亡在海马起源颞叶癫痫中的生信研究\\2026-12-13_GigaScience_Revision\\audit_rebuild\\output\\map_GPL10558.csv": {
+      "status": "ok",
+      "bytes": 1160887
+    },
+    "C:\\Users\\19367\\Desktop\\小胶质细胞脂滴累积（LDAM）联合铁死亡在海马起源颞叶癫痫中的生信研究\\2026-12-13_GigaScience_Revision\\audit_rebuild\\scripts\\04_build_150.R": {
+      "status": "ok",
+      "bytes": 5867
+    }
+  },
+  "summary": {
+    "bundled_missing": 0,
+    "external_missing": 0,
+    "full_rerun_possible": true,
+    "note": "external_missing is expected when the ZIP is unzipped on a different machine and does not invalidate archived outputs."
+  }
+}

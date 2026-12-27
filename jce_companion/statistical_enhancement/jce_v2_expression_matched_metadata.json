@@ -1,0 +1,38 @@
+{
+  "seed": 2026122702,
+  "monte_carlo_draws": 10000,
+  "expression_deciles": 10,
+  "primary_null": "platform universe; absent-from-matrix detection stratum + expression deciles",
+  "exact_overlap_recomputation_matches_frozen": true,
+  "n_pairs": 210,
+  "list_symbols_absent_total": 720,
+  "universes": {
+    "GSE32534": {
+      "platform": "GPL570",
+      "M_platform": 21467,
+      "M_detected": 21467,
+      "n_detection_strata": 10,
+      "absent_stratum_size": 0
+    },
+    "GSE16969": {
+      "platform": "GPL570",
+      "M_platform": 21467,
+      "M_detected": 21467,
+      "n_detection_strata": 10,
+      "absent_stratum_size": 0
+    },
+    "GSE143272": {
+      "platform": "GPL10558",
+      "M_platform": 31416,
+      "M_detected": 10556,
+      "n_detection_strata": 11,
+      "absent_stratum_size": 20860
+    }
+  },
+  "not_matched": [
+    "effect direction",
+    "engine filtering history",
+    "published-list thresholding/selection",
+    "pathway co-regulation"
+  ]
+}

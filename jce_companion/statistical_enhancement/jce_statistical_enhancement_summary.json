@@ -1,0 +1,30 @@
+{
+  "seed": 20261227,
+  "bootstrap_iterations": 10000,
+  "inputs": {
+    "overlap_long": "C:\\Users\\19367\\Desktop\\小胶质细胞脂滴累积（LDAM）联合铁死亡在海马起源颞叶癫痫中的生信研究\\2026-12-13_GigaScience_Revision\\audit_rebuild\\output\\overlap_long.csv",
+    "pipeline_summary": "C:\\Users\\19367\\Desktop\\小胶质细胞脂滴累积（LDAM）联合铁死亡在海马起源颞叶癫痫中的生信研究\\2026-12-13_GigaScience_Revision\\audit_rebuild\\output\\pipeline_summary.csv",
+    "mapping_table": "C:\\Users\\19367\\Desktop\\小胶质细胞脂滴累积（LDAM）联合铁死亡在海马起源颞叶癫痫中的生信研究\\2026-12-13_GigaScience_Revision\\audit_rebuild\\output\\mapping_table.csv",
+    "GPL570": "C:\\Users\\19367\\Desktop\\小胶质细胞脂滴累积（LDAM）联合铁死亡在海马起源颞叶癫痫中的生信研究\\2026-12-13_GigaScience_Revision\\audit_rebuild\\output\\map_GPL570.csv",
+    "GPL10558": "C:\\Users\\19367\\Desktop\\小胶质细胞脂滴累积（LDAM）联合铁死亡在海马起源颞叶癫痫中的生信研究\\2026-12-13_GigaScience_Revision\\audit_rebuild\\output\\map_GPL10558.csv",
+    "b3_predictions": "C:\\Users\\19367\\Desktop\\小胶质细胞脂滴累积（LDAM）联合铁死亡在海马起源颞叶癫痫中的生信研究\\methods_paper\\reanalysis_v1.0\\B3\\derivation_nested_cv_predictions.tsv",
+    "b3_repeat_metrics": "C:\\Users\\19367\\Desktop\\小胶质细胞脂滴累积（LDAM）联合铁死亡在海马起源颞叶癫痫中的生信研究\\methods_paper\\reanalysis_v1.0\\B3\\derivation_nested_cv_repeat_metrics.tsv",
+    "b3_fold_metrics": "C:\\Users\\19367\\Desktop\\小胶质细胞脂滴累积（LDAM）联合铁死亡在海马起源颞叶癫痫中的生信研究\\methods_paper\\reanalysis_v1.0\\B3\\derivation_nested_cv_fold_metrics.tsv"
+  },
+  "outputs": [
+    "jce_wilson_intervals.csv",
+    "jce_cluster_sensitivity.csv",
+    "jce_match_strata.csv",
+    "jce_random_overlap_baseline.csv",
+    "jce_random_overlap_summary.csv",
+    "jce_repeated_cv_uncertainty.csv"
+  ],
+  "interpretation_boundaries": [
+    "The 150 pipelines are a designed computational grid, not an independent random sample of studies.",
+    "Only five epilepsy transcriptome contrasts and three published gene lists are represented.",
+    "The platform-uniform hypergeometric null does not match expression abundance, detection power, effect direction, or pathway selection.",
+    "Repeated CV folds and repeats share analysis groups; fold AUCs must not be treated as independent observations.",
+    "The contamination gate was fixed before nested CV; gate selection uncertainty is not included in model CV intervals.",
+    "GSE32534 leave-one-out contrasts share nine of ten samples and do not support an independent-binomial CI."
+  ]
+}

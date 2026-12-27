@@ -1,0 +1,5 @@
+scope,n_pairs,n_nonempty_evaluable,median_observed,median_expected_uniform_platform,median_expected_detected_expression,median_expected_stratified,median_null_q975_stratified,n_stratified_mc_p_lt_0_05,pct_stratified_mc_p_lt_0_05
+all_same_dataset_including_empty,210,210,1.0,0.07639419404125286,0.19098143236074272,0.8099777394801091,3.0,46,21.904761904761905
+all_same_dataset_nonempty,210,158,3.0,0.2586261777438248,0.6927339901477833,0.8099777394801091,3.0,46,29.11392405063291
+L1_including_empty,60,60,16.5,4.742801942977863,5.660315833605068,12.273455103916211,18.5,30,50.0
+L1_nonempty,60,48,84.5,5.660315833605068,10.496576140122048,12.273455103916211,18.5,30,62.5
